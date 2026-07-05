@@ -1,0 +1,214 @@
+{
+  "basics": {
+    "name": "Gagandeep Kaur",
+    "label": "Technical Writer | Docs-As-Code/DDLC Expert | User-Centric Documentation",
+    "email": "gagantechwriter@gmail.com",
+    "phone": "+91-9899719217",
+    "summary": "Meticulous & Ardent Technical Writer with overall 15+ years of experience in understanding of key technical writing concepts and processes with Academic teaching exposure; Proven skills in learning & translating intricate technical concepts and government processes into clear, structured, and actionable content.",
+    "location": {
+      "city": "Gurugram",
+      "countryCode": "IN"
+    }
+  },
+  "work": [
+    {
+      "name": "Cubastion Consulting Pvt. Ltd.",
+      "position": "Associate Consultant",
+      "summary": "Delhi, India",
+      "startDate": "2025-07",
+      "endDate": "2026-03",
+      "highlights": [
+        "Owned end-to-end product understanding and documentation for the MoRTH project",
+        "Translated complex government workflows into clear SOPs and activity guides",
+        "Collaborated with developers and government SMEs to ensure accuracy of technical documentation, including API documentation for integrated MoRTH portals",
+        "Structured content into user-friendly formats, improving navigation and usability"
+      ]
+    },
+    {
+      "name": "Confai Solutions",
+      "position": "Technical Writer (On-Roll)",
+      "summary": "Hyderabad, India (Remote)",
+      "startDate": "2023-04",
+      "endDate": "2025-07",
+      "highlights": [
+        "Developed and maintained user guides, manuals, and online help content for software products",
+        "Refined content for clarity and consistency, adhering to style guides and brand standards",
+        "Collaborated with developers, product managers, and UX teams to align documentation with product updates",
+        "Ensured accuracy, quality, and consistency through thorough reviews and proofreading"
+      ]
+    },
+    {
+      "name": "Confai Solutions",
+      "position": "Technical Writer (Freelancing)",
+      "summary": "Hyderabad, India",
+      "startDate": "2021-10",
+      "endDate": "2023-03",
+      "highlights": [
+        "Developed and maintained user guides, manuals, and online help content for software products",
+        "Refined content for clarity and consistency, adhering to style guides and brand standards",
+        "Collaborated with developers, product managers, and UX teams to align documentation with product updates",
+        "Ensured accuracy, quality, and consistency through thorough reviews and proofreading"
+      ]
+    },
+    {
+      "name": "iCloudEMS",
+      "position": "Content Writer (Freelancing)",
+      "summary": "Pune, India (Remote)",
+      "startDate": "2021-10",
+      "endDate": "2022-02",
+      "highlights": [
+        "Authored 10-12 high-impact blogs per month, ensuring strong audience engagement and business growth",
+        "Applied SEO strategies that improved rankings from page 5 to page 1, boosting organic traffic",
+        "Strengthened content library through research-driven articles, increasing readership and engagement",
+        "Supported lead generation by promoting EMS & ERP solutions aligned with business goals"
+      ]
+    },
+    {
+      "name": "iCloudEMS",
+      "position": "Content Writer",
+      "summary": "Pune, India (Remote)",
+      "startDate": "2021-04",
+      "endDate": "2021-10",
+      "highlights": [
+        "Owned 90-95% of digital content, driving SEO improvements and achieving top-page Google rankings for key terms",
+        "Designed and executed digital marketing strategies, increasing customer acquisition, engagement, and conversions",
+        "Scaled social media presence across Facebook, Twitter, LinkedIn, and Instagram, boosting brand visibility and follower growth",
+        "Optimized marketing processes and tools, improving efficiency, ROI, and channel effectiveness"
+      ]
+    },
+    {
+      "name": "Manav Rachna International Institute of Research Studies",
+      "position": "Assistant Professor",
+      "summary": "India",
+      "startDate": "2012-07",
+      "endDate": "2021-03",
+      "highlights": [
+        "Designed and delivered industry-aligned curriculum, integrating contemporary frameworks and case-based learning",
+        "Updated curriculum to align with academic standards and evolving industry trends",
+        "Developed course materials, lecture content, and academic resources to enhance student engagement and learning outcomes"
+      ]
+    },
+    {
+      "name": "Gurgaon Institute of Technology & Management",
+      "position": "Lecturer",
+      "summary": "Gurgaon, India",
+      "startDate": "2011-01",
+      "endDate": "2012-07",
+      "highlights": [
+        "Created high-quality instructional content, including case studies, assignments, and assessment frameworks",
+        "Guided students in academic writing, research methodology, and thesis development"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "IIT Roorkee (Intellipaat)",
+      "studyType": "Executive PG Diploma",
+      "area": "AI/ML",
+      "endDate": "2026"
+    },
+    {
+      "institution": "Technokraft",
+      "studyType": "Post Graduate Diploma",
+      "area": "Technical Writing",
+      "endDate": "2024"
+    },
+    {
+      "institution": "Deenbandhu ChhotuRam University of Science & Technology",
+      "studyType": "M.Tech.",
+      "area": "Electronics and Communications Engineering",
+      "endDate": "2011"
+    },
+    {
+      "institution": "APEEJAY College of Engineering - Gurugram",
+      "studyType": "B.Tech.",
+      "area": "Electronics and Communications Engineering",
+      "endDate": "2009"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "GATE and UGC-NET",
+      "date": "2012"
+    },
+    {
+      "name": "Learning DITA using Oxygen XML"
+    },
+    {
+      "name": "Training on MadCap Flare"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Core Functional Skills",
+      "keywords": [
+        "Technical Writing & Documentation",
+        "Cross-functional Coordination",
+        "Quality Assurance",
+        "Content Simplification",
+        "Docs-as-Code methodology",
+        "Documentation Lifecycle Management",
+        "Content Versioning & Source Control (Git-based workflows)",
+        "Continuous Documentation (CD)",
+        "Documentation Pipelines (CI/CD for docs)",
+        "Content Strategy & User Experience",
+        "Process Mapping & Collaboration",
+        "Research & Analysis",
+        "Agile Environment",
+        "Peer Review/Proof-Reading",
+        "Community Engagement",
+        "SME Collaboration",
+        "Graphic and Multimedia Integration",
+        "Regulatory Compliance & Documentation"
+      ]
+    },
+    {
+      "name": "Soft Skills",
+      "keywords": [
+        "Communication & Attention to Detail",
+        "Analytical Thinking & Problem-Solving",
+        "Cross-Functional Collaboration",
+        "Active Listening & Ownership",
+        "Stakeholder Management",
+        "Continuous Learning Mindset",
+        "Time Management"
+      ]
+    },
+    {
+      "name": "Publishing Tools",
+      "keywords": ["MS Word", "Adobe FrameMaker"]
+    },
+    {
+      "name": "Online Help",
+      "keywords": ["Adobe RoboHelp", "Madcap Flare"]
+    },
+    {
+      "name": "Line Art Tools",
+      "keywords": ["MS Visio"]
+    },
+    {
+      "name": "Web Technology",
+      "keywords": ["HTML", "CSS", "XML", "Markdown", "DITA"]
+    },
+    {
+      "name": "eLearning Tools",
+      "keywords": ["Adobe Captivate", "Articulate Storyline"]
+    },
+    {
+      "name": "Graphic Tools",
+      "keywords": ["Snagit", "Camtasia"]
+    },
+    {
+      "name": "Programming Languages",
+      "keywords": ["Python"]
+    }
+  ],
+  "languages": [
+    {
+      "language": "English"
+    },
+    {
+      "language": "Hindi"
+    }
+  ]
+}
